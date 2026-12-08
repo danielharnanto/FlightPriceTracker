@@ -1,24 +1,24 @@
-FLIGHT PRICE REPORT — 2026-12-06
+FLIGHT PRICE REPORT — 2026-12-08
 ==========================================================
 
 Asia multi-city (via LAX) — Feb–Mar 2027
 ----------------------------------------------------------
   One way · JFK→LAX Feb 12: $348 ▼ −$4 (1.1%) | low $205 high $366
-  One way · JFK→LAX Feb 13: $189 ▼ −$79 (29.5%) | low $189 high $319
+* One way · JFK→LAX Feb 13: $189 → unchanged | low $189 high $319
   One way · Jakarta CGK→JFK Mar 22: $618 ▼ −$7 (1.1%) | low $583 high $649
-* One way · Jakarta CGK→JFK Mar 25: $618 ▲ +$2 (0.3%) | low $560 high $659
+  One way · Jakarta CGK→JFK Mar 25: $618 ▲ +$2 (0.3%) | low $560 high $659
   Trip total: $189 out + $618 home = $807
 
 Italy → France → Netherlands → Belgium — Jun 2027
 ----------------------------------------------------------
-* Norse · out Jun 2 · back Jun 13: —
+  Norse · out Jun 2 · back Jun 13: —
   Norse · out Jun 2 · back Jun 14: —
-  Norse · out Jun 3 · back Jun 13: —
+* Norse · out Jun 3 · back Jun 13: —
   Norse · out Jun 3 · back Jun 14: —
   Any airline · out Jun 2 · back Jun 13 (benchmark): $736 ▼ −$4 (0.5%) | low $650 high $800
 
 FAILED SEARCHES:
-  - Norse · out Jun 2 · back Jun 13: Google Flights hasn't returned any results for this query.
+  - Norse · out Jun 3 · back Jun 13: Google Flights hasn't returned any results for this query.
 
-API searches this month: 12/100
+API searches this month: 14/100
 (* = checked today)
