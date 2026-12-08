@@ -20,5 +20,5 @@ Italy → France → Netherlands → Belgium — Jun 2027
 FAILED SEARCHES:
   - Norse · out Jun 3 · back Jun 13: Google Flights hasn't returned any results for this query.
 
-API searches this month: 14/100
+API searches this month: 16/100
 (* = checked today)
